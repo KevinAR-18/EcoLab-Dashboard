@@ -156,6 +156,7 @@ release_note_v2.1.4.txt
 # Local Writing / Markdown
 # =========================
 *.md
+!test/esp32c3_local_http/README.md
 
 # =========================
 # Installer / Executable Artifacts
