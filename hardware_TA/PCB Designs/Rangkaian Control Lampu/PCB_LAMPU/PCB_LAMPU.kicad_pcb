@@ -276,7 +276,7 @@
 				(xyz -0 -0 90)
 			)
 		)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Relay_Module_1ch v1.step"
+		(model "${KIPRJMOD}/../../3dmodels/Relay_Module_1ch v1.step"
 			(offset
 				(xyz -1.5 8.5 2.5)
 			)
@@ -477,7 +477,7 @@
 				(xyz -0 -0 90)
 			)
 		)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Relay_Module_1ch v1.step"
+		(model "${KIPRJMOD}/../../3dmodels/Relay_Module_1ch v1.step"
 			(offset
 				(xyz -1.2 8.5 2.5)
 			)
@@ -988,18 +988,7 @@
 			(uuid "eff0a1d3-2407-41ef-8722-1b11ba913b28")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/TerminalBlock.3dshapes/TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Screw Terminal Block 5mm 3-way.step"
+		(model "${KIPRJMOD}/../../3dmodels/Screw Terminal Block 5mm 3-way.step"
 			(offset
 				(xyz 5 0 0)
 			)
@@ -1510,7 +1499,7 @@
 			(uuid "42aaece4-7318-41aa-9ae5-4f15977b27a1")
 		)
 		(embedded_fonts no)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Screw Terminal Block 5mm 3-way.step"
+		(model "${KIPRJMOD}/../../3dmodels/Screw Terminal Block 5mm 3-way.step"
 			(offset
 				(xyz 5 0 0)
 			)
@@ -1877,7 +1866,7 @@
 				(xyz -0 -0 -90)
 			)
 		)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Relay_Module_1ch v1.step"
+		(model "${KIPRJMOD}/../../3dmodels/Relay_Module_1ch v1.step"
 			(offset
 				(xyz -1.5 8.5 2)
 			)
@@ -2245,7 +2234,7 @@
 				(xyz -0 -0 90)
 			)
 		)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Relay_Module_1ch v1.step"
+		(model "${KIPRJMOD}/../../3dmodels/Relay_Module_1ch v1.step"
 			(offset
 				(xyz -1.4 8.5 2)
 			)
@@ -2756,7 +2745,7 @@
 			(uuid "1dca7bcc-7cb7-47a3-8f54-2d9fe7fc4d8e")
 		)
 		(embedded_fonts no)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Screw Terminal Block 5mm 3-way.step"
+		(model "${KIPRJMOD}/../../3dmodels/Screw Terminal Block 5mm 3-way.step"
 			(offset
 				(xyz 5 0 0)
 			)
@@ -3267,7 +3256,7 @@
 			(uuid "54e79a65-9ade-45d6-8b98-ae4aab512124")
 		)
 		(embedded_fonts no)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Screw Terminal Block 5mm 3-way.step"
+		(model "${KIPRJMOD}/../../3dmodels/Screw Terminal Block 5mm 3-way.step"
 			(offset
 				(xyz 5 0 0)
 			)
@@ -3468,7 +3457,7 @@
 				(xyz -0 -0 90)
 			)
 		)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Relay_Module_1ch v1.step"
+		(model "${KIPRJMOD}/../../3dmodels/Relay_Module_1ch v1.step"
 			(offset
 				(xyz -1.5 8.5 2.5)
 			)
@@ -4101,6 +4090,61 @@
 			(uuid "1dc4ff60-04fa-4812-8aee-65e71a58edc1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../3dmodels/xl6009_dc-dc_boost_buck.step"
+			(offset
+				(xyz -0.5 -1 2.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 -90)
+			)
+		)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step"
+			(offset
+				(xyz -11.5 -23.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step"
+			(offset
+				(xyz 10.5 -23.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step"
+			(offset
+				(xyz 10.5 21.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step"
+			(offset
+				(xyz -11.5 21.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "TRAFO:TRAFOV1"
 		(layer "F.Cu")
@@ -4258,6 +4302,17 @@
 			(uuid "2428d784-5a24-49af-ab40-5d3cdd2b7784")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../3dmodels/modul_acdc_sederhana.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "RF_Module:WEMOS_D1_mini_light"
 		(layer "F.Cu")
@@ -4763,7 +4818,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/d1_mini_kicad-master/wemos-mini-d1.stp"
+		(model "${KIPRJMOD}/../../3dmodels/wemos-mini-d1.step"
 			(offset
 				(xyz 11.5 -9.5 11.5)
 			)
@@ -5371,7 +5426,7 @@
 			(uuid "d3cfd613-77c6-483e-a65e-04a9cc56e18b")
 		)
 		(embedded_fonts no)
-		(model "D:/KULIAH/SEMESTER 7/PCB LAMPU/LIB/RELAY/Screw Terminal Block 5mm 3-way.step"
+		(model "${KIPRJMOD}/../../3dmodels/Screw Terminal Block 5mm 3-way.step"
 			(offset
 				(xyz 5 0 0)
 			)
