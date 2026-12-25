@@ -605,7 +605,7 @@
 			(uuid "942d6d5b-dc11-4220-9bff-181a8d8a0285")
 		)
 		(embedded_fonts no)
-		(model "D:/#File Kuliah TRIK/Semester 8/Riset Elektronis/SMD fuse holder v7.step"
+		(model "${KIPRJMOD}/../3dmodels/SMD fuse holder v7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1952,7 +1952,7 @@
 			(uuid "b38f8651-1ba8-485a-b0a5-60b38d5e47ca")
 		)
 		(embedded_fonts no)
-		(model "D:/#File Kuliah TRIK/Semester 8/Riset Elektronis/IC_Sockel_6P.stp"
+		(model "${KIPRJMOD}/../3dmodels/IC_Sockel_6P.step"
 			(offset
 				(xyz 0 4 0)
 			)
@@ -1963,7 +1963,7 @@
 				(xyz -90 0 -180)
 			)
 		)
-		(model "D:/#File Kuliah TRIK/Semester 8/Riset Elektronis/Moc3021.step"
+		(model "${KIPRJMOD}/../3dmodels/Moc3021.step"
 			(offset
 				(xyz 0 0 5)
 			)
@@ -4070,7 +4070,7 @@
 			(uuid "9b35cc8c-4fdf-48a1-8e00-5b95430ac51c")
 		)
 		(embedded_fonts no)
-		(model "D:/#File Kuliah TRIK/Semester 8/Riset Elektronis/CDRH104R.STEP"
+		(model "${KIPRJMOD}/../3dmodels/CDRH104R.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16028,7 +16028,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "D:/#File Kuliah TRIK/Semester 8/Riset Elektronis/esp32 c3 supermini.step"
+		(model "${KIPRJMOD}/../3dmodels/esp32 c3 supermini.step"
 			(offset
 				(xyz -9 11.75 11)
 			)
@@ -16372,7 +16372,7 @@
 			(uuid "d26b811a-ce39-45ff-aa13-8191f06c4c0b")
 		)
 		(embedded_fonts no)
-		(model "D:/#File Kuliah TRIK/Semester 8/Riset Elektronis/BH-642.STEP"
+		(model "${KIPRJMOD}/../3dmodels/BH-642.step"
 			(offset
 				(xyz 12 0 0)
 			)
@@ -16383,7 +16383,7 @@
 				(xyz 0 0 -180)
 			)
 		)
-		(model "D:/#File Kuliah TRIK/Semester 8/Riset Elektronis/CR2032.stp"
+		(model "${KIPRJMOD}/../3dmodels/CR2032.step"
 			(offset
 				(xyz 12 0 7)
 			)
