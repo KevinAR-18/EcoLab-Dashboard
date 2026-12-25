@@ -172,6 +172,8 @@ hardware_TA/PCB\ Designs/**/.history/
 hardware_TA/PCB\ Designs/**/fp-info-cache
 hardware_TA/PCB\ Designs/**/*.step
 hardware_TA/PCB\ Designs/**/*.stp
+# model 3D yang dipakai board (path relatif) harus ikut repo
+!hardware_TA/PCB\ Designs/3dmodels/*.step
 hardware_TA/PCB\ Designs/**/*.SLDPRT
 hardware_TA/PCB\ Designs/**/*.dxf
 hardware_TA/PCB\ Designs/**/*.bak
