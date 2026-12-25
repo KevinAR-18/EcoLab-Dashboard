@@ -905,6 +905,17 @@
 			(uuid "8d7c2a45-4217-4d31-b29f-44bb3d301604")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../3dmodels/modul_acdc_sederhana.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "RF_Module:WEMOS_D1_mini_light"
 		(layer "F.Cu")
@@ -1465,7 +1476,7 @@
 				(xyz -0 -0 -0)
 			)
 		)
-		(model "D:/KULIAH/SEMESTER 7/PCB AC/LIB/d1_mini_kicad-master/wemos-mini-d1.stp"
+		(model "${KIPRJMOD}/../../3dmodels/wemos-mini-d1.step"
 			(offset
 				(xyz 12 -9.5 11.5)
 			)
@@ -1662,15 +1673,59 @@
 			(uuid "303f11d7-4451-4ba1-8545-a4a377ba6977")
 		)
 		(embedded_fonts no)
-		(model "D:/KULIAH/SEMESTER 7/stepup CN6009.step"
+		(model "${KIPRJMOD}/../../3dmodels/xl6009_dc-dc_boost_buck.step"
 			(offset
-				(xyz 0 -1 1)
+				(xyz -0.5 -1 2.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -90)
+				(xyz -90 0 -90)
+			)
+		)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step"
+			(offset
+				(xyz -11.5 -23.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step"
+			(offset
+				(xyz 10.5 -23.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step"
+			(offset
+				(xyz 10.5 21.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step"
+			(offset
+				(xyz -11.5 21.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
 			)
 		)
 	)
