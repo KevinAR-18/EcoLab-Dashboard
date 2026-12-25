@@ -20,6 +20,43 @@ The system currently supports:
 
 ---
 
+## Gallery
+
+![EcoLab Dashboard demo: power monitoring, lamp control, sensors, and smart socket switching](docs/screenshots/demo.gif)
+
+> All values shown in the screenshots and demo are **sample data**. They were captured without any connection to the MQTT broker, Firebase, Growatt, or physical devices.
+
+### Desktop application (PySide6)
+
+| Power Monitoring | Control Room |
+|---|---|
+| ![Power monitoring page](docs/screenshots/power-monitoring.png) | ![Control room page](docs/screenshots/control-room.png) |
+| **Environment Monitoring** | **Smart Socket** |
+| ![Environment monitoring page](docs/screenshots/environment.png) | ![Smart socket page](docs/screenshots/smart-socket.png) |
+
+<p align="center">
+  <img src="docs/screenshots/login.png" alt="Login page" width="320">
+</p>
+
+### Hardware: PCB 3D renders (KiCad)
+
+**Smart Socket** (ESP32-C3), designed by Stephanus Kevin Andika Rata
+
+| Top | Angled | Bottom |
+|---|---|---|
+| ![Smart Socket PCB, top](docs/hardware/smart-socket-atas.png) | ![Smart Socket PCB, angled](docs/hardware/smart-socket-serong.png) | ![Smart Socket PCB, bottom](docs/hardware/smart-socket-bawah.png) |
+
+**Smart Lamp** and **Smart AC**, designed by Ilham Purnomo
+
+| Board | Top | Angled |
+|---|---|---|
+| Smart Lamp | ![Smart Lamp PCB, top](docs/hardware/kontrol-lampu-atas.png) | ![Smart Lamp PCB, angled](docs/hardware/kontrol-lampu-serong.png) |
+| Smart AC | ![Smart AC PCB, top](docs/hardware/kontrol-ac-atas.png) | ![Smart AC PCB, angled](docs/hardware/kontrol-ac-serong.png) |
+
+Some 3D models are approximations; in particular, the AC-DC module on the lamp and AC boards is a simplified model.
+
+---
+
 ## Main Features
 
 - **Firebase Authentication**: email/password, Google Sign-In, and Guest Mode
